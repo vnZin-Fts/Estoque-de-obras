@@ -54,15 +54,3 @@ As instruções de instalação, configuração e execução serão adicionadas 
 
 O projeto está na fase de preparação do ambiente e implementação do back-end.
 
-## Próximas etapas
-
-- Preparação do ambiente Node.js.
-- Configuração da conexão com PostgreSQL.
-- Desenvolvimento da API REST.
-- Implementação das regras de negócio.
-- Desenvolvimento da interface.
-- Testes e validações.
-
----
-
-Projeto desenvolvido com o objetivo de aplicar conhecimentos em desenvolvimento web, modelagem de banco de dados e construção de APIs REST em um cenário real de controle de estoque.
